@@ -1,32 +1,45 @@
-  <p id="ex1"> exercicis works!</p>
+<p id="ex1"> exercicis works!</p>
 
-  <p id="ex2"></p>
+<p id="ex2"></p>
 
-  <h1 id="ex3">Yelowsubmanrile</h1>
-  <table id="ex4">
-    <tr>
-      <td>
-          ex4
-      </td>
-    </tr>
-  </table>
-  <ul class="lista">
-    <li class="lista">Goku</li>
-    <li class="lista">Tia</li>
-    <li class="lista">Ali</li>
-    <li class="lista">6euros euros</li>
-  </ul>
+<h1 id="ex3">Yelowsubmanrile</h1>
+<table id="ex4">
+  <tr>
+    <td>
+      ex4
+    </td>
+  </tr>
+</table>
+<ul class="lista">
+  <li class="lista">Goku</li>
+  <li class="lista">Tia</li>
+  <li class="lista">Ali</li>
+  <li class="lista">6euros euros</li>
+</ul>
 
-  <p id="ex6">Juan dame mis 2 euros euros porfa que estoy sin euros euros </p>
-  <p>{{countWords("ex6")}}</p>
+<p id="ex6">Juan dame mis 2 euros euros porfa que estoy sin euros euros </p>
+<p>{{ countWords("ex6") }}</p>
 
-  <select id="opciones">
-    <option value="1">Uno</option>
-    <option value="2">Dos</option>
-    <option value="3">Tres</option>
-  </select>
+<select id="opciones">
+  <option value="1">Uno</option>
+  <option value="2">Dos</option>
+  <option value="3">Tres</option>
+</select>
 
-  <div id="resultado"></div>
+<div id="resultado"></div>
 
-  <button onclick= "mostrarOpciones()">Mostrar valores</button>
+<button onclick="mostrarOpciones()">Mostrar valores</button>
 
+<div id="texto"> Texto ejemplo1 ceaidnowqdi2peod23 m,rmi3o noi meaopf mai nwiandk wm mpokpom owpjfioena o</div>
+<div id="texto">
+  Texto ejemplo1
+</div>
+
+<app-component2 [texto]="texto"></app-component2>
+
+<p>Títol: {{llibre.titol}}</p>
+<ul>
+  @for (tematica of llibre.tematiques; track $index) {
+    <li>{{tematica}}</li>
+  }
+</ul>

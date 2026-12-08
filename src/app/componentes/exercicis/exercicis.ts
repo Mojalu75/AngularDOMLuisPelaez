@@ -1,15 +1,22 @@
 import {Component, OnInit} from '@angular/core';
 import { yellowSubmarine, changeSize, countWords, mostrarOpciones} from './funcions.js';
-import {count} from 'rxjs';
+import {Servei1} from '../../servicios/servei1'
+import {Component2} from '../component2/component2';
+import {Llibre} from '../Llibre';
 @Component({
-  imports: [],
+  imports: [
+    Component2
+  ],
   selector: 'app-exercicis',
   styleUrl: './exercicis.css',
   templateUrl: './exercicis.html',
 })
 export class Exercicis implements OnInit{
+  texto: string = "Texto ejemplo1";
+  llibre: Llibre;
 
-  constructor() {
+  constructor(private Servicio: Servei1) {
+    this.llibre = this.Servicio.crearLlibre();
 
   }
 
@@ -30,6 +37,7 @@ export class Exercicis implements OnInit{
     ex7.src = "./image.jpg"
     document.body.appendChild(ex7)
 
+    this.Servicio.text = document.getElementById("texto")!.innerHTML
   }
 
   protected readonly countWords = countWords;
