@@ -1,0 +1,7 @@
+#ex4 {
+  border: 5px solid blue;
+}
+
+.lista::first-letter {
+  font-size: 33px;
+}
