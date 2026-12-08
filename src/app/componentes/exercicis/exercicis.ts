@@ -1,5 +1,5 @@
 import {Component, OnInit} from '@angular/core';
-import { yellowSubmarine, changeSize, countWords } from "./funcions.js";
+import { yellowSubmarine, changeSize, countWords, mostrarOpciones} from './funcions.js';
 import {count} from 'rxjs';
 @Component({
   imports: [],
